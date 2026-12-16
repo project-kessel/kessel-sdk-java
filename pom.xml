@@ -51,7 +51,7 @@
         <grpc.version>1.86.0</grpc.version>
         <protobuf.version>4.37.0</protobuf.version>
         <nimbus-oauth.version>11.39.1</nimbus-oauth.version>
-        <jackson.version>2.23.0</jackson.version>
+        <jackson.version>2.23.1</jackson.version>
         
         <!-- Allow deploying the parent POM so it is available for consumers -->
         <maven.deploy.skip>false</maven.deploy.skip>
